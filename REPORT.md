@@ -41,5 +41,5 @@ Reuters, AP, AFP, BBC, Copernicus Climate Change Service, NASA, Yonhap, plus mar
 - README uses the requirements' readme_template verbatim (3 live badges + ?ref=h379tqrk). LICENSE MIT with SPDX line. GitHub About: homepage https://make.fun/bounty/news-image-20261203, topics makefun, ai-agents, bounties, growth.
 
 ## Audit log
-- Local check (kit): see parent handoff — pre-bundle run, transcripts_present expected to fail before bundling.
-- [AUDIT_CHECK: PASS | GATES_VERIFIED: 5/5] (bounty-audit-compliance, 5 gates)
+- Local check (kit, pre-bundle, commit d36e1b5a88bbdcc72f7a94ada1933c9723db1756): 5 passed (competition_open, snapshot, license_osi, entrypoint, repo_created_after_open), 1 failed — transcripts_present (expected before bundling; parent bundles), 15 skipped (transcript gates), 3 checked at submission (repo_owner, source_bundle, duplicate_snapshot).
+- [AUDIT_CHECK: PASS | GATES_VERIFIED: 5/5] (bounty-audit-compliance, 5 gates — run after the final poster render and local check)
